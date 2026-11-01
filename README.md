@@ -34,9 +34,9 @@ I enjoy learning how things work, experimenting with new tools, and building pra
 - 🚀 Building projects to turn knowledge into practical skills.
 - 🌱 Improving every day, one concept and one commit at a time.
 
-## 🛠️ Technologies & Tools
+## 🛠️  The Technologies & Tools I use
 
-### Languages
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -55,13 +55,13 @@ I enjoy learning how things work, experimenting with new tools, and building pra
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Developer Tools
+### My Developer Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## 🎯 Current Learning Goals
+## 🎯 My Current Learning Goals
 
 - Strengthening my Python and C++ fundamentals.
 - Understanding databases, SQL, and data modelling.
