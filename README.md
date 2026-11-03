@@ -21,7 +21,7 @@ Building projects, solving problems, and growing one commit at a time.
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me tech
 
 I'm a Data Science student interested in the intersection of data, software development, and technology.
 
@@ -85,7 +85,7 @@ I enjoy learning how things work, experimenting with new tools, and building pra
 
 ### Learn. Build. Improve.
 
-*Every expert was once a beginner who kept going.*
+*Each and Every expert was once a beginner who kept going.*
 
 ### Contact
 -GitHub: https://github.com/Phanuel901
