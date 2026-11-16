@@ -6,9 +6,9 @@
 
 <div align="center">
 
-# Hi, I'm Phanuel 👋
+# Hi, I'm Phanuel 👋👨‍💻
 
-### Data Science Student | Aspiring Software Engineer
+### Data Science Student🧑🏽‍🏫 | Aspiring Software Engineer👽
 
 Building projects, solving problems, and growing one commit at a time.
 
