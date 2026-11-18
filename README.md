@@ -85,7 +85,7 @@ I enjoy learning how things work, experimenting with new tools, and building pra
 
 ### Learn. Build. Improve.
 
-*Each and Every expert was once a beginner who kept going.*
+*Each and Every expert was once a beginner who kept going👨‍💻.*
 
 ### Contact
 -GitHub: https://github.com/Phanuel901
