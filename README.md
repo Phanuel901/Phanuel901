@@ -21,7 +21,7 @@ Building projects, solving problems, and growing one commit at a time.
 
 ---
 
-## 👨‍💻 About Me tech
+## 👨‍💻 About Me in tech
 
 I'm a Data Science student interested in the intersection of data, software development, and technology.
 
