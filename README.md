@@ -1,97 +1,204 @@
 <div align="center">
 
-<img src="./banner.png.jpeg" width="100%" alt="Phanuel - Data Science and Software Development">
+<img src="./banner.png.jpeg" width="100%" alt="Phanuel | Data Science & Software Engineering"/>
 
-</div>
+<br/>
 
-<div align="center">
+# PHANUEL AGUM
 
-# Hi, I'm Phanuel 👋👨‍💻
+### Data Science Student · Aspiring Software Engineer
 
-### Data Science Student🧑🏽‍🏫 | Aspiring Software Engineer👽
+**Building ideas into software. Learning the engineering behind it.**
 
-Building projects, solving problems, and growing one commit at a time.
+<p>
+  <a href="https://github.com/Phanuel901">
+    <img src="https://img.shields.io/badge/GitHub-Phanuel901-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Software%20Engineering-0F9D91?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-4169E1?style=for-the-badge" />
+</p>
 
-*Turning curiosity into code and ideas into reality.*
-
-[![GitHub followers](https://img.shields.io/github/followers/Phanuel901?style=for-the-badge&logo=github&color=0f9d91)](https://github.com/Phanuel901)
-[![Profile Views](https://komarev.com/ghpvc/?username=Phanuel901&style=for-the-badge&color=0f9d91)](https://github.com/Phanuel901)
+<img src="https://komarev.com/ghpvc/?username=Phanuel901&label=PROFILE%20VIEWS&color=0F9D91&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me in tech
+## `01` — About Me
 
-I'm a Data Science student interested in the intersection of data, software development, and technology.
+I'm a Data Science student with a growing passion for software engineering, problem-solving, and building technology that solves practical problems.
 
-I enjoy learning how things work, experimenting with new tools, and building practical projects that solve real-world problems.
+I enjoy understanding how software works beneath the surface, from programming fundamentals and algorithms to databases, backend architecture, and complete applications.
 
-- 🎓 Studying Data Science.
-- 💻 Learning Python, C++, and full-stack development.
-- 📊 Exploring data analysis and machine learning.
-- 🗄️ Learning database design and SQL with PostgreSQL.
-- 🚀 Building projects to turn knowledge into practical skills.
-- 🌱 Improving every day, one concept and one commit at a time.
+Rather than learning technologies in isolation, I focus on applying what I learn through practical projects.
 
-## 🛠️  The Technologies & Tools I use
+**A little about my journey:**
+
+- 🎓 Pursuing Data Science.
+- 💻 Developing my programming skills with C++ and Python.
+- 🏗️ Building full-stack applications and backend systems.
+- 🗄️ Exploring relational databases, SQL, and database architecture.
+- 📊 Developing my understanding of data analysis and machine learning.
+- 🌱 Committed to continuous learning, experimentation, and improvement.
+
+My philosophy is simple:
+
+> Don't just learn how to use technology. Understand how it works, why it works, and how to build with it.
+
+---
+
+## `02` — What I'm Building
+
+I believe the best way to become a better engineer is to build actual software.
+
+Here are some of the projects I'm working on.
+
+### 🛍️ El Champion Collection
+**E-commerce Platform**
+
+Developing a full-stack clothing e-commerce platform with a focus on reliability, inventory management, and practical business operations.
+
+**Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · Next.js · TypeScript
+
+### 📦 Phanvex
+**Inventory & Sales Management SaaS**
+
+A web-first inventory and sales management platform designed to help businesses manage their products, stock, and daily operations.
+
+**Technologies:** Python · FastAPI · PostgreSQL · Next.js · TypeScript
+
+### 🤖 Vara SI
+**AI Chatbot**
+
+An AI-powered conversational application exploring modern API integration, conversation management, and intelligent user interactions.
+
+**Technologies:** Python · FastAPI · PostgreSQL · Next.js · OpenAI API
+
+### 🕌 MAMU Website
+**University Association Platform**
+
+Developing a website for the Muslim Association of Meru University, featuring announcements, events, leadership information, prayer times, and other community resources.
+
+**Technologies:** Python · FastAPI · PostgreSQL · SQLAlchemy · HTML · CSS · JavaScript
+
+---
+
+## `03` — Technology Stack
+
+Technologies and tools I'm learning and working with.
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css" />
+</p>
 
 ### Data Science & Machine Learning
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
-### Web Development & Databases
+### Developer Tools
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+</p>
 
-### My Developer Tools
+---
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+## `04` — Software Engineering Journey
 
-## 🎯 My Current Learning Goals
+I'm following a structured learning path to develop strong computer science and software engineering fundamentals.
 
-- Strengthening my Python and C++ fundamentals.
-- Understanding databases, SQL, and data modelling.
-- Building reliable applications with proper backend architecture.
-- Learning data analysis and machine learning step by step.
-- Writing cleaner, more maintainable code.
+My current priorities include:
 
-## 📈 My GitHub Activity
+- **Programming Fundamentals:** Strengthening my understanding of C++.
+- **Object-Oriented Programming:** Learning how to structure and organise software.
+- **Data Structures & Algorithms:** Developing efficient problem-solving skills.
+- **Database Engineering:** Understanding relational databases, SQL, and data modelling.
+- **Backend Engineering:** Building APIs, authentication systems, and reliable application architectures.
+- **Software Development Practices:** Git, GitHub, testing, debugging, and maintainable code.
+
+I don't want to simply become someone who knows multiple programming languages.
+
+I want to become an engineer who understands the principles behind the software they build.
+
+---
+
+## `05` — GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Phanuel901&show_icons=true&theme=tokyonight&hide_border=true)
+<a href="https://github.com/Phanuel901">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Phanuel901&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+</a>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Phanuel901&layout=compact&theme=tokyonight&hide_border=true)
+<a href="https://github.com/Phanuel901">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phanuel901&layout=compact&theme=tokyonight&hide_border=true" />
+</a>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Phanuel901&theme=tokyonight&hide_border=true" alt="GitHub streak statistics"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Phanuel901&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph"/>
 
 </div>
 
 ---
 
+## `06` — Beyond the Code
+
+I'm interested in:
+
+- Software engineering and computer science.
+- Artificial intelligence and machine learning.
+- Data science and analytics.
+- Building products and solving real-world problems.
+- Exploring emerging technologies.
+
+I believe consistency, curiosity, and a willingness to solve difficult problems are essential ingredients for becoming a great engineer.
+
+---
+
+## `07` — Let's Connect
+
+I'm always interested in connecting with developers, learning from other engineers, and exploring opportunities to collaborate on meaningful projects.
+
 <div align="center">
 
-### Learn. Build. Improve.
+<a href="https://github.com/Phanuel901">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-*Each and Every expert was once a beginner who kept going👨‍💻.*
+<a href="mailto:agumphanuel901@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-### Contact
--GitHub: https://github.com/Phanuel901
+<br/><br/>
 
--Email: agumphanuel901@gmail.com
+### LEARN. BUILD. UNDERSTAND. IMPROVE.
 
--Whatsapp: +254140502234
+*Every expert was once a beginner who refused to stop learning.*
+
+**Thanks for visiting my profile.**
 
 </div>
