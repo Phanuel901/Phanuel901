@@ -1,62 +1,65 @@
 <div align="center">
 
-<img src="./banner.png.jpeg" width="100%" alt="Phanuel | Software Engineering and Data Science"/>
+<img src="./banner.png.jpeg" width="100%" alt="Phanuel Agum"/>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=PHANUEL%20AGUM&fontSize=50&fontColor=14B8A6&animation=fadeIn&fontAlignY=55" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=14B8A6&center=true&vCenter=true&width=800&lines=Data+Science+Student;Aspiring+Software+Engineer;Backend+%26+Full-Stack+Developer+in+Progress;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Technology;Learning.+Building.+Improving." />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Phanuel+Agum+%F0%9F%91%8B;Data+Science+Student;Aspiring+Software+Engineer;Turning+Ideas+Into+Code;Learning.+Building.+Improving." alt="Typing SVG"/>
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-0D9488?style=for-the-badge&labelColor=080F1C"/>
+<img src="https://img.shields.io/badge/FIELD-DATA%20SCIENCE-0891B2?style=for-the-badge&labelColor=080F1C"/>
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-6366F1?style=for-the-badge&labelColor=080F1C"/>
 
-<br/>
+<br/><br/>
 
-<p>
-  <img src="https://img.shields.io/badge/FOCUS-Software%20Engineering-0D9488?style=for-the-badge&labelColor=0B1120"/>
-  <img src="https://img.shields.io/badge/FIELD-Data%20Science-0891B2?style=for-the-badge&labelColor=0B1120"/>
-  <img src="https://img.shields.io/badge/MINDSET-Always%20Learning-6366F1?style=for-the-badge&labelColor=0B1120"/>
-</p>
+<img src="https://komarev.com/ghpvc/?username=Phanuel901&label=PROFILE+VISITORS&color=14B8A6&style=for-the-badge"/>
 
 <br/>
 
 <a href="https://github.com/Phanuel901">
-<img src="https://komarev.com/ghpvc/?username=Phanuel901&label=PROFILE+VISITORS&color=14B8A6&style=for-the-badge" alt="Profile visitors"/>
+<img src="https://img.shields.io/github/followers/Phanuel901?style=social&logo=github" alt="GitHub followers"/>
 </a>
 
 </div>
 
-<br/>
-
 ---
 
 <div align="center">
 
-## ◈ WHO AM I?
+# ◈ ABOUT ME
 
-### A curious mind. A builder. An engineer in progress.
+### Curious Mind. Technical Thinker. Engineer in Progress.
 
 </div>
 
-I'm a **Data Science student** passionate about software engineering, computer science, data, and technology.
+I'm a **Data Science student** with a strong interest in software engineering, computer science, artificial intelligence, and technology.
 
-My interest goes beyond writing code. I enjoy understanding the principles behind software, exploring how systems work, solving challenging problems, and transforming ideas into practical solutions.
+I enjoy exploring how technology works beneath the surface, understanding complex systems, solving problems, and transforming ideas into practical solutions.
 
-I believe becoming a good engineer requires more than knowing programming languages. It requires understanding algorithms, system architecture, databases, problem-solving, and the discipline to write reliable software.
+My interests extend beyond writing code. I'm particularly interested in understanding the engineering principles that make software reliable, scalable, efficient, and maintainable.
 
-**My approach is simple:**
+```text
+    THINK  →  DESIGN  →  BUILD  →  TEST  →  IMPROVE
+```
+
+**My principles:**
 
 - Understand the fundamentals before chasing frameworks.
-- Build real things instead of collecting tutorials.
-- Write code that is readable, maintainable, and reliable.
-- Embrace difficult problems as opportunities to improve.
-- Never stop learning.
-
-<br/>
+- Build real solutions instead of collecting tutorials.
+- Write clean, maintainable, and reliable code.
+- Develop strong problem-solving and analytical skills.
+- Never stop questioning how things work.
+- Improve consistently, one concept at a time.
 
 ---
 
 <div align="center">
 
-## ◈ MY TECHNOLOGY UNIVERSE
+# ◈ TECHNOLOGY UNIVERSE
 
-*Tools and technologies I'm learning and working with.*
+*The tools, languages, and technologies in my learning journey.*
 
 </div>
 
@@ -68,7 +71,7 @@ I believe becoming a good engineer requires more than knowing programming langua
 
 </div>
 
-### ⚙️ Backend Engineering
+### ⚙️ Backend Engineering & Databases
 
 <div align="center">
 
@@ -94,7 +97,7 @@ I believe becoming a good engineer requires more than knowing programming langua
 
 </div>
 
-### 🛠️ Developer Tools
+### 🛠️ Development Environment
 
 <div align="center">
 
@@ -102,42 +105,41 @@ I believe becoming a good engineer requires more than knowing programming langua
 
 </div>
 
-<br/>
-
 ---
 
 <div align="center">
 
-## ◈ MY SOFTWARE ENGINEERING JOURNEY
+# ◈ ENGINEERING ROADMAP
 
-**Building strong foundations, one concept at a time.**
+### Building the foundations of a software engineer.
 
 </div>
 
-| Area | Current Direction |
+| Domain | Learning Focus |
 |:---|:---|
 | Programming | C++ and Python |
 | Computer Science | Programming fundamentals and problem-solving |
-| Data Structures & Algorithms | Developing algorithmic thinking |
-| Backend Engineering | APIs, authentication and system architecture |
-| Databases | PostgreSQL, SQL and database modelling |
+| Data Structures | Understanding data organisation |
+| Algorithms | Efficiency and computational thinking |
+| Backend Engineering | APIs, authentication and architecture |
+| Database Engineering | PostgreSQL, SQL and data modelling |
 | Frontend Engineering | React, Next.js and TypeScript |
 | Data Science | Data analysis and machine learning |
-| Developer Workflow | Git, GitHub, testing and debugging |
+| Engineering Practices | Git, testing, debugging and maintainability |
 
-My long-term goal is to develop the technical depth required to design, build, understand, and maintain reliable software systems.
-
-<br/>
+**My objective:** To develop the technical depth required to design, build, understand, and maintain reliable software systems.
 
 ---
 
 <div align="center">
 
-## ◈ GITHUB ANALYTICS
+# ◈ GITHUB PERFORMANCE CENTER
 
-*Every commit represents another step in the learning process.*
+*My development activity, contributions, and coding journey.*
 
 <br/>
+
+### 📊 GitHub Statistics
 
 <a href="https://github.com/Phanuel901">
 
@@ -149,23 +151,35 @@ My long-term goal is to develop the technical depth required to design, build, u
 
 <br/><br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=Phanuel901&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6" alt="GitHub contribution streak"/>
+### 🔥 Contribution Streak
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Phanuel901&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Phanuel901&bg_color=0D1117&color=14B8A6&line=0891B2&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity"/>
+### ⚡ Contribution Activity
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Phanuel901&bg_color=0D1117&color=14B8A6&line=0891B2&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Development%20Activity"/>
 
 </div>
-
-<br/>
 
 ---
 
 <div align="center">
 
-## ◈ BEYOND THE CODE
+# ◈ MY 3D CONTRIBUTION WORLD
 
-I'm particularly interested in:
+### Every contribution builds another layer of progress.
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D GitHub Contribution Calendar"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# ◈ BEYOND THE CODE
 
 **Computer Science · Software Architecture · Artificial Intelligence · Machine Learning · Data Engineering · Problem Solving**
 
@@ -175,25 +189,24 @@ I enjoy exploring the intersection of these fields and understanding how they ca
 
 ---
 
-## ◈ LET'S CONNECT
+# ◈ CONNECT WITH ME
 
-<p>
 <a href="https://github.com/Phanuel901">
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="mailto:agumphanuel901@gmail.com">
 <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
-</p>
 
-<br/>
+<br/><br/>
 
 ### LEARN. BUILD. UNDERSTAND. IMPROVE.
 
-**"The goal isn't just to write code. It's to understand the engineering behind it."**
+*"The goal isn't just to write code. It's to understand the engineering behind it."*
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:0891B2,100:0D1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:0891B2,100:080F1C&height=160&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
