@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=PHANUEL%20AGUM&fontSize=50&fontColor=14B8A6&animation=fadeIn&fontAlignY=55" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=14B8A6&center=true&vCenter=true&width=800&lines=Data+Science+Student+At+MUST;Learning+Software+Engineering;Full-Stack+Developer+in+Progress;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Technology;Learning.+Building.+Improving." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=14B8A6&center=true&vCenter=true&width=800&lines=Data+Science+Student+at+MUST;Learning+Software+Engineering;Full-Stack+Developer+in+Progress;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Technology;Learning.+Building.+Improving." />
 
 <br/>
 
