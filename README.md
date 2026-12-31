@@ -109,7 +109,7 @@ My interests extend beyond writing code. I'm particularly interested in understa
 
 <div align="center">
 
-# ◈ ENGINEERING ROADMAP
+# ◈ MY ENGINEERING ROADMAP
 
 ### Building the foundations of a software engineer.
 
@@ -189,7 +189,7 @@ I enjoy exploring the intersection of these fields and understanding how they ca
 
 ---
 
-# ◈ CONNECT WITH ME
+# ◈ CONNECT WITH ME ANY TIME
 
 <a href="https://github.com/Phanuel901">
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
