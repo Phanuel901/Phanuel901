@@ -189,7 +189,7 @@ I enjoy exploring the intersection of these fields and understanding how they ca
 
 ---
 
-# ◈ CONNECT WITH ME ANY TIME
+# ◈ CONNECT WITH ME ANY TIME ANY DAY
 
 <a href="https://github.com/Phanuel901">
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
